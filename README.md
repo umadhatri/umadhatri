@@ -2,7 +2,7 @@
 
 ### Security Researcher · Security Engineer · Reverse Engineer · CTF Creator
 
-I’m a cybersecurity researcher and Project Engineer at **CySTAR, IIT Madras**. I build, break, operate, and analyze systems to understand how they behave under real-world conditions.
+I’m a cybersecurity researcher and Project Engineer at **Advanced Security Threat Research and Architecture (ASTRA) Lab, IIT Madras**. I build, break, operate, and analyze systems to understand how they behave under real-world conditions.
 
 My work focuses on **security engineering, vulnerability research, binary reverse engineering, network-policy verification, honeypot infrastructure, and CTF challenge development**. I am particularly interested in projects that turn security theory into working systems—whether that means observing attacks in the wild, validating access-control policies, or building practical cybersecurity labs.
 
